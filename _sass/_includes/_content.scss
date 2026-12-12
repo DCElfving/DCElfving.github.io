@@ -293,6 +293,43 @@
 	margin: 0 auto;
 }
 
+// An image (or figure, with a caption) as wide as the text column on phones (instead of 70%); as .image-wrap from tablets up
+.single .column-image {
+	max-width: 85%;
+	margin: 0 auto 20px;
+
+	img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+
+	figcaption {
+		margin-top: 8px;
+		font-size: 0.8em;
+		line-height: 1.4;
+		opacity: 0.7;
+	}
+
+	@include mq(tabletp) {
+		max-width: 70%;
+		margin-bottom: 30px;
+	}
+
+	@include mq(laptop) {
+		margin-bottom: 40px;
+	}
+}
+
+// breathing room when an image follows a paragraph
+.single p + .column-image {
+	margin-top: 30px;
+
+	@include mq(laptop) {
+		margin-top: 44px;
+	}
+}
+
 .video {
 	position: relative;
 	width: 100%;
