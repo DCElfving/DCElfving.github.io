@@ -1,5 +1,5 @@
 ---
-order: 0
+order: 15
 title: 'Spacetime'
 subtitle: 'An AI-assisted life journal'
 #date: 2026-12-12
